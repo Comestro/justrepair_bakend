@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "a6e286e15eae51b3ef0a123449a63191",
+    "content-hash": "bbfc166f82753f565e1621cffaaf3e16",
     "packages": [
         {
             "name": "barryvdh/laravel-dompdf",
@@ -6737,6 +6737,78 @@
                 "source": "https://github.com/tijsverkoyen/CssToInlineStyles/tree/v2.4.0"
             },
             "time": "2025-12-02T11:56:42+00:00"
+        },
+        {
+            "name": "tymiqly/iq-artisan",
+            "version": "v1.0.1",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/ankurjhaaa/iq-artisan.git",
+                "reference": "e1abfe43299d5eeb0ea359a46189e932fab73991"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/ankurjhaaa/iq-artisan/zipball/e1abfe43299d5eeb0ea359a46189e932fab73991",
+                "reference": "e1abfe43299d5eeb0ea359a46189e932fab73991",
+                "shasum": ""
+            },
+            "require": {
+                "illuminate/console": "^11.0|^12.0|^13.0",
+                "illuminate/http": "^11.0|^12.0|^13.0",
+                "illuminate/routing": "^11.0|^12.0|^13.0",
+                "illuminate/support": "^11.0|^12.0|^13.0",
+                "illuminate/view": "^11.0|^12.0|^13.0",
+                "php": "^8.2",
+                "symfony/console": "^7.0|^8.0",
+                "symfony/http-foundation": "^7.0|^8.0"
+            },
+            "require-dev": {
+                "orchestra/testbench": "^9.0|^10.0|^11.0",
+                "phpunit/phpunit": "^10.5|^11.0|^12.0|^13.0"
+            },
+            "type": "library",
+            "extra": {
+                "laravel": {
+                    "providers": [
+                        "Tymiqly\\IqArtisan\\IqArtisanServiceProvider"
+                    ]
+                }
+            },
+            "autoload": {
+                "psr-4": {
+                    "Tymiqly\\IqArtisan\\": "src/"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "Ankur Jha",
+                    "homepage": "https://tymiqly.com"
+                }
+            ],
+            "description": "A lightweight, password-protected, database-independent Laravel Artisan and recovery console.",
+            "homepage": "https://tymiqly.com",
+            "keywords": [
+                "artisan",
+                "console",
+                "database-independent",
+                "developer-tools",
+                "iq-artisan",
+                "laravel",
+                "recovery",
+                "shared-hosting",
+                "terminal",
+                "tymiqly",
+                "web-console"
+            ],
+            "support": {
+                "issues": "https://github.com/ankurjhaaa/iq-artisan/issues",
+                "source": "https://github.com/ankurjhaaa/iq-artisan/tree/v1.0.1"
+            },
+            "time": "2026-12-13T22:55:34+00:00"
         },
         {
             "name": "vlucas/phpdotenv",
