@@ -77,6 +77,7 @@ return [
         'queue:restart',
         'schedule:list',
         'up',
+        'migrate:fresh'
     ],
 
     'blocked_commands' => [
